@@ -1,5 +1,8 @@
+## Definitions of done ✅
+* De planning, samenwerking en teamafspraken zijn gedocumenteerd in de Wiki en project-board
+
 # WEEK 1: PERFORMANCE MATTERS 📉
-> Ontwerp en maak met een team een website voor een opdrachtgever waarbij je verschillende performance technieken toepast 
+_Ontwerp en maak met een team een website voor een opdrachtgever waarbij je verschillende performance technieken toepast._ 
 ## Analysefase 🕵🏾‍♀️🕵🏽‍♂️
 ### Samenwerkingsafspraken 🤝🏽
 ### Teamcanvas 💪🏽
