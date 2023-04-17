@@ -4,7 +4,9 @@
 ### Samenwerkingsafspraken 🤝🏽
 ### Teamcanvas 💪🏽
 ### User stories 👥
-Ons twee uitgekozen user stories waaraan we gaan werken tijdens deze sprint. 
+De twee uitgekozen user stories waaraan we gaan werken tijdens deze sprint. 
+
+**User stories project- board:**
 
 > #23. Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit
 
