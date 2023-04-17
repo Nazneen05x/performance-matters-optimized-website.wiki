@@ -8,7 +8,7 @@ _Ontwerp en maak met een team een website voor een opdrachtgever waarbij je vers
 ### Teamcanvas 💪🏽
 Ons samengestelde Teamcanvas, met informatie over ons gemaakte: afspraken, verwachtingen en doelen.
 ### User stories 👥
-Ons twee uitgekozen user stories, die we gaan ontwerpen en bouwen (ontwikkelen) voor de opdrachtgevers (Vini Mini🥚). 
+Hieronder de twee uitgekozen user stories, die we gaan ontwerpen en bouwen (ontwikkelen) voor de opdrachtgevers (Vini Mini🥚). 
 
 > #23. Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit
 
