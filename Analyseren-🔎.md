@@ -14,3 +14,5 @@ Hieronder de twee uitgekozen user stories, die we gaan ontwerpen en bouwen (ontw
 
 > #20. Als ouder wil ik van een product informatie en het stappenplan kunnen bekijken, zodat ik kan beslissen of ik een product wil kopen.
 ### Project-board 📋
+
+> Bekijk hier ons project board (planning): https://github.com/users/Nazneen05x/projects/4
