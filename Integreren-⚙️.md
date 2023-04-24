@@ -1,5 +1,5 @@
 ## Definitions of done ✅
-* Je website is online gepubliceerd
+* Je website is online gepubliceerd✔️
 
 ## Cyclic.sh 👩🏾‍💻
 
