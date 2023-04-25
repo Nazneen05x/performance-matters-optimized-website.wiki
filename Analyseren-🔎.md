@@ -7,6 +7,9 @@ _Ontwerp en maak met een team een website voor een opdrachtgever waarbij je vers
 ### Samenwerkingsafspraken 🤝🏽
 ### Teamcanvas 💪🏽
 Ons samengestelde Teamcanvas, met informatie over ons gemaakte: afspraken, verwachtingen en doelen.
+
+<img width="700" alt="" src="https://user-images.githubusercontent.com/112861261/234269949-152496d9-7257-434d-917c-1f61589a741c.jpeg">
+
 ### User stories 👥
 Hieronder de twee uitgekozen user stories, die we gaan ontwerpen en bouwen (ontwikkelen) voor de opdrachtgevers (Vini Mini🥚). 
 
