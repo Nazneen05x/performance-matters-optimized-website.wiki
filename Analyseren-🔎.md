@@ -7,7 +7,7 @@ _Ontwerp en maak met een team een website voor een opdrachtgever waarbij je vers
 ### Samenwerkingsafspraken 🤝🏽
 * **Communicatiekanaal:** WhatsApp en Microsoft teams.
 * Maandag, woensdag en donderdag meeting (stand-up) dagen.
-* Dinsdag en donderdag individueel werken aan je eingen onderdeel (Pagina en devices versies) van het project.
+* Dinsdag en donderdag individueel werken aan je eingen onderdeel (Pagina,devices versies) van het project.
 * Na het coderen, gelijk de code pushen en pullen  naar GitHub (desktop). 
 ### Teamcanvas 💪🏽
 Ons samengestelde Teamcanvas, met informatie over ons gemaakte: afspraken, verwachtingen en doelen.
