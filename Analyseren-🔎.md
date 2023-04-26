@@ -1,5 +1,5 @@
 ## Definitions of done ✅
-* De planning, samenwerking en teamafspraken zijn gedocumenteerd in de Wiki en project-board
+* De planning, samenwerking en teamafspraken zijn gedocumenteerd in de Wiki en project-board✔️
 
 # WEEK 1: PERFORMANCE MATTERS 📉
 _Ontwerp en maak met een team een website voor een opdrachtgever waarbij je verschillende performance technieken toepast._ 
