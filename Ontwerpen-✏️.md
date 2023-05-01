@@ -8,5 +8,6 @@
 
 # WEEK 2 (meivakantie): PERFORMANCE MATTERS 📉
 
+## Maandag 01/05/2023 ✍️ - Nazneen
 
-
+## Schets ✍️ 
