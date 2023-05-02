@@ -12,5 +12,16 @@
 
 ##  Schets ✏️
 
-<img width="700" alt="" src="https://user-images.githubusercontent.com/112861261/235716301-1d2af202-e00e-4f29-8765-552fb01f3bf3.jpg">
+<img width="650" alt="" src="https://user-images.githubusercontent.com/112861261/235716301-1d2af202-e00e-4f29-8765-552fb01f3bf3.jpg">
+
+## Dinsdag 02/05/2023 ✍️ - Nazneen
+
+## ✨Figma Ontwerp - Desktop✨
+<img width="700" alt="Scherm­afbeelding 2023-05-02 om 19 16 14" src="https://user-images.githubusercontent.com/112861261/235737589-0a964a16-0012-4014-83e5-bbd229d87836.png">
+
+
+## ✨Figma Ontwerp - Mobile✨
+
+<img width="700" alt="Scherm­afbeelding 2023-05-02 om 19 19 37" src="https://user-images.githubusercontent.com/112861261/235738327-07ec217c-8b42-4568-858f-c4b6a313382b.png">
+
 
