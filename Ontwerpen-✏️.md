@@ -11,3 +11,6 @@
 ## Maandag 01/05/2023 ✍️ - Nazneen
 
 ##  Schets ✏️
+
+<img width="700" alt="" src="https://user-images.githubusercontent.com/112861261/235716301-1d2af202-e00e-4f29-8765-552fb01f3bf3.jpg">
+
