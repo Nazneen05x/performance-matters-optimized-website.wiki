@@ -24,4 +24,6 @@
 
 <img width="700" alt="Scherm­afbeelding 2023-05-02 om 19 19 37" src="https://user-images.githubusercontent.com/112861261/235738327-07ec217c-8b42-4568-858f-c4b6a313382b.png">
 
-
+# WEEK 3: PERFORMANCE MATTERS 📉
+## Dinsdag 09/05/2023 ✍️ - Nazneen
+## ✨Figma Ontwerp
