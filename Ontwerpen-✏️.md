@@ -27,3 +27,4 @@
 # WEEK 3: PERFORMANCE MATTERS 📉
 ## Dinsdag 09/05/2023 ✍️ - Nazneen
 ## ✨Figma Ontwerp - Desktop ✨
+<img width="700" alt="Scherm­afbeelding 2023-05-11 om 09 27 22" src="https://github.com/Nazneen05x/performance-matters-optimized-website/assets/112861261/373eb463-f341-4d2c-b595-ea3777972be8">
