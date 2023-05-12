@@ -8,3 +8,9 @@ Op school hebben wij samen hard gewerkt en af en toe thuis ook, hierdoor hebben 
 
 Uit de feedback bleek dat wij op een lijn zaten. We hadden gelijksoortige feedback, het kwam erop neer dat we persoonlijk iets meer initiatief moesten nemen en dat we bij het documenteren iets beter moesten overleggen. Het coderen ging daarnaast wel erg goed en soepel. Hieronder is de feedback te zien. 
 
+
+## Resultaat
+
+Tijdens het werken aan de website hebben wij een aantal performance techieken gebruikt, deze zijn allemaal te zien in de wiki (link).
+
+Verder vinden wij dat we een mooi resultaat hebben geleverd, mede door de planning in onze project board. Ons project board zag er strak uit, alle taken waren duidelijk, iedereen wist welke taak die moest volbrengen en er stond een duidelijke deadline. Helaas hebben we niet elke taak uit kunnen voeren omdat we daar te weinig tijd voor hadden, Rayan was voor 2 weken op vakantie namelijk. Voor de taken die nog open staan hebben wij issues aangemaakt. 
