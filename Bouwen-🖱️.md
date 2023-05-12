@@ -1,3 +1,7 @@
+# Definitions of done ✅
+* Je hebt met een team aan de opdracht van een opdrachtgever gewerkt
+* Verschillende Frontend Performance technieken zijn toegepast en gedocumenteerd in de Living-Styleguide
+
 ## Soepel begin
 Het bouwen ging erg soepel, door het duidelijke ontwerp die wij hadden konden we gemakkelijk beginnen. We zijn mobile first begonnen om zo de website gelijk responsive te kunnen maken. Dit ging erg soepel, de eerste pagina was al snel af. Op de eerste pagina hebben we ook weer data ingeladen met de onderstaande code:
 
@@ -39,6 +43,3 @@ loader.style.display = "none";
 })
 ```
 
-# Definitions of done ✅
-* Je hebt met een team aan de opdracht van een opdrachtgever gewerkt
-* Verschillende Frontend Performance technieken zijn toegepast en gedocumenteerd in de Living-Styleguide
