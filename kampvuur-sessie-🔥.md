@@ -8,6 +8,9 @@ Op school hebben wij samen hard gewerkt en af en toe thuis ook, hierdoor hebben 
 
 Uit de feedback bleek dat wij op een lijn zaten. We hadden gelijksoortige feedback, het kwam erop neer dat we persoonlijk iets meer initiatief moesten nemen en dat we bij het documenteren iets beter moesten overleggen. Het coderen ging daarnaast wel erg goed en soepel. Hieronder is de feedback te zien. 
 
+![WhatsApp Image 2023-05-12 at 12 37 10](https://github.com/Nazneen05x/performance-matters-optimized-website/assets/112861261/1ee5384d-9307-4d5c-9750-e0e2a75e9b71)
+
+
 
 ## Resultaat
 
