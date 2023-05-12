@@ -3,7 +3,7 @@ Het bouwen ging erg soepel, door het duidelijke ontwerp die wij hadden konden we
 
 ```html
         <!-- Twee categorienen Ei en Pinda -->
-        <section class="roelie">
+        <section class="data-pinda-ei">
             <% categories.forEach(categorie=> { %>
                 <% if(categorie.titel==="Ei" || categorie.titel==="Pinda" ) { %>
                     <article class="producten-div">
