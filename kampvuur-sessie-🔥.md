@@ -19,6 +19,13 @@ Uit de feedback bleek dat wij op een lijn zaten. We hadden gelijksoortige feedba
 
 ## ✨Resultaat✨
 
-Tijdens het werken aan de website hebben wij een aantal performance techieken gebruikt, deze zijn allemaal te zien in de wiki (link).
+Tijdens het werken aan de website hebben wij een aantal performance techieken gebruikt, deze zijn allemaal te zien in de wiki.
+
+> Bouwen: https://github.com/Nazneen05x/performance-matters-optimized-website/wiki/Bouwen-%F0%9F%96%B1%EF%B8%8F
+
+
+> Living style guide: https://github.com/RayanSp/livingstyleguide-performance/wiki/Living-styleguide
 
 Verder vinden wij dat we een mooi resultaat hebben geleverd, mede door de planning in onze project board. Ons project board zag er strak uit, alle taken waren duidelijk, iedereen wist welke taak die moest volbrengen en er stond een duidelijke deadline. Helaas hebben we niet elke taak uit kunnen voeren omdat we daar te weinig tijd voor hadden, Rayan was voor 2 weken op vakantie namelijk. Voor de taken die nog open staan hebben wij issues aangemaakt. 
+
+> Bekijk hier de issues: https://github.com/Nazneen05x/performance-matters-optimized-website/issues
