@@ -20,7 +20,7 @@ Het bouwen ging erg soepel, door het duidelijke ontwerp die wij hadden konden we
 
 ##  Performance matters
 
-Ook hebben we op de performance gelet, zo hebben wij >loading="lazy" toegepast en de JPG en PNG images geconvert naar Webp. In de test fase staat maar over de performance van onze website. 
+Ook hebben we op de performance gelet, zo hebben wij >loading="lazy" toegepast en de JPG en PNG images geconvert naar Webp. In de test fase staat maar over de performance van onze website. Het maken van responsive images is nog niet helemaal gelukt, hier hebben wij een issue voor aangemaakt en gaan we verder aan werken in de volgende sprint. 
 
 ```html
 <img class="pindas-img" src="/Pinda-versierlsel.webp" loading="lazy" alt="pinda">
