@@ -22,6 +22,23 @@ Het bouwen ging erg soepel, door het duidelijke ontwerp die wij hadden konden we
 
 Ook hebben we op de performance gelet, zo hebben wij >loading="lazy" toegepast en de JPG en PNG images geconvert naar Webp. In de test fase staat maar over de performance van onze website. 
 
+```html
+<img class="pindas-img" src="/Pinda-versierlsel.webp" loading="lazy" alt="pinda">
+```
+
+## Loader 
+Verder hebben we ook een loader gemaakt met javascript, dit houdt in dat er een loading icoontje te zien is in beeld tot de pagina volledig geladen is. Hieronder is de code hiervoor te zien. 
+
+```js
+var loader = document.getElementById("preloader");
+
+window.addEventListener("load", function(){
+
+loader.style.display = "none";
+
+})
+```
+
 # Definitions of done ✅
 * Je hebt met een team aan de opdracht van een opdrachtgever gewerkt
 * Verschillende Frontend Performance technieken zijn toegepast en gedocumenteerd in de Living-Styleguide
