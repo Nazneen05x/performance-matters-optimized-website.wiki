@@ -5,6 +5,9 @@
 Ondanks dat Rayan 2 weken op vakantie was, hebben wij naar onze mening een mooi resultaat behaald. De communicatie was strak, we hadden een duidelijke planning waarbij wij een project board hebben gebruikt en onze kwaliteiten pasten goed bij elkaar. 
 Op school hebben wij samen hard gewerkt en af en toe thuis ook, hierdoor hebben wij in een korte tijd bijna de gehele website afgekregen. 
 
+> Bekijk hier de project board: https://github.com/users/Nazneen05x/projects/4
+
+> Bekijk hier de website: https://azure-ladybug-tam.cyclic.app/
 
 ## 🗣️ Tips en Tops (feedback) 
 
