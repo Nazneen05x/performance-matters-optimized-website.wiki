@@ -9,4 +9,4 @@
 * [Bouwen 🖱️](https://github.com/Nazneen05x/performance-matters-optimized-website/wiki/Bouwen-%F0%9F%96%B1%EF%B8%8F)
 * [Integreren ⚙️](https://github.com/Nazneen05x/performance-matters-optimized-website/wiki/Integreren-%E2%9A%99%EF%B8%8F)
 * [Testen 🔗](https://github.com/Nazneen05x/performance-matters-optimized-website/wiki/Testen-%F0%9F%94%97)
-* [kampvuur sessie 🔥](https://github.com/Nazneen05x/performance-matters-optimized-website/wiki/kampvuur-sessie-%F0%9F%94%A5)
+* [Kampvuursessie 🔥](https://github.com/Nazneen05x/performance-matters-optimized-website/wiki/Kampvuursessie-%F0%9F%94%A5)
