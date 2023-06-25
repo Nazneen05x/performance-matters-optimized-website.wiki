@@ -51,3 +51,40 @@ loader.style.display = "none";
 ```
 
 ## Responsive images (picture) ❌
+We hebben een Performance audit uitgevoerd op de productpagina. De uitslag van de Performance audit, heeft aangeven dat we ons afbeeldingen een `width en een height` moeten geven. We hebben les gekregen op school hoe we deze probleem kunnen oplossen. 
+
+De volgende elementen kunnen dit probleem oplossen (Responsive images)
+* picture
+* source media/source srcset
+*  type
+* alt
+
+We hebben geprobeerd om Responsive images te implementeren op de productpagina maar is helaas niet gelukt.
+
+## Hieronder zie je de code die in ons code staat.
+               <picture>
+            <source media="(min-width: 1024px)" type="image/webp" srcset=" <%= product.plaatjes.smallAsWebP %> <%= product.plaatjes.originalAsWebP %>  <%= product.plaatjes.width %> ">
+            <img class="pindaproducten" src=" <%= product.plaatjes[0].url %>"  alt="pindaofeiproducten">
+        </picture>
+
+
+                <!-- <picture>
+                    <source srcset="<%= product.plaatjes[0].url.original %> 1000w,
+                                    <%= product.plaatjes[0].url.small %> 1000w,">
+
+
+                    <source srcset="<%= product.plaatjes[0].url.originalAsWebP %> 1056w,
+                                    <%= product.plaatjes[0].url.smallAsWebP %> 1056w,"
+                                    type="image/webp">
+
+
+                    <img class="pindaproducten" src=" <%= product.plaatjes[0].url.original %>"  alt="pindaofeiproducten">
+
+
+
+
+                </picture> -->
+
+
+
+> Bekijk hier de code in de repo: https://github.com/Nazneen05x/performance-matters-optimized-website/blob/7d8eb3a41bb2c9f16764470bee2133e6b65ec738/views/pinda-ei-producten.ejs#L12-L28
